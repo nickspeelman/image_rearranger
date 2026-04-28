@@ -9,7 +9,7 @@ const CONFIG = {
   gridCols: 128,
   gridRows: 128,
 
-  animationMs: 3000
+  animationMs: 6000
 };
 
 const canvas = document.getElementById("canvas");
